@@ -1,0 +1,6 @@
+{
+  "name": "LIVEFURNITURE.",
+  "description": "Discover timeless furniture that brings comfort, beauty and elegance into your living space.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
